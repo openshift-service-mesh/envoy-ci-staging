@@ -6,6 +6,7 @@ on:
     types: [opened, synchronize, reopened]
     branches:
       - release/v1.34
+      - release/v1.35
 
 concurrency:
   group: ci-auth-pr-${{ github.event.pull_request.number }}

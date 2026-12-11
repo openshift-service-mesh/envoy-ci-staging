@@ -617,16 +617,16 @@ docutils==0.21.2 \
     #   sphinx
     #   sphinx-rtd-theme
     #   sphinx-tabs
-envoy-base-utils==0.6.9 \
-    --hash=sha256:664dcc19ee12125398222a7628bdcbb40e265b3846e197e4014434fcd273fd61 \
-    --hash=sha256:b088b7621b5075005c48cdbef5db5675827b7b63550be7d880d395261fdcdb20
+envoy-base-utils==0.6.13 \
+    --hash=sha256:76fe82e003665616d8326fdc4845055f3aeb2120f16933055efcbd6f00550ec8 \
+    --hash=sha256:d6d70100bccbd9d7aa1760bffd2ab96221650026fbe678b2292dee3f45eb2e4f
     # via
     #   -r requirements.in
     #   envoy-code-check
     #   envoy-docs-sphinx-runner
-envoy-code-check==0.6.7 \
-    --hash=sha256:76b0edf0b95d8a31b5d78481b3a7f5ae4a2925c04d2158e77cc3549653a4213e \
-    --hash=sha256:7b7fbc99c114f663126be738095945d479e0b4c6f71d3d784bc234d9d9098a8d
+envoy-code-check==0.6.11 \
+    --hash=sha256:b58373b3d5aa9a762ec9431f0bbdfd9ae2ff3a007f165146fbc520bd9c027e87 \
+    --hash=sha256:c8611d3a4118ab70db8deb6b7d1c1e9d5e0652304f64d7525697ebfda8cc1392
     # via -r requirements.in
 envoy-docs-sphinx-runner==0.3.2 \
     --hash=sha256:76ca59da2237b6aabc453ed067808aa7d603913e1de0ad8b2db3dddee99190be \
